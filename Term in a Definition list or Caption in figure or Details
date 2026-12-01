@@ -1,18 +1,22 @@
+<!-- Typical definition list usage --> 
 <dl> 
-  <dt>Cat</dt> 
-      <dd>A domestic animal that likes fish.</dd> 
-  <dt>Skunk</dt> 
-      <dd>A wild animal that needs deodorant.</dd> 
+  <dt>Vole</dt> 
+    <dd>Small creature related to the weasel</dd> 
+  <dt>Weasel</dt> 
+    <dd>Small creature related to the vole</dd> 
 </dl>
 
-<!-- Terms definitions don't have to pair match --> 
-<dl> 
-  <dt>Cat</dt> 
-  <dt>Fritz</dt> 
-  <dt>Sylvester</dt> 
-      <dd>A domestic animal that likes fish.</dd> 
-  <dt>Skunk</dt> 
-  <dt>Pepe Le Pew</dt> 
-      <dd>A wild animal that needs deodorant.</dd> 
-  <dt>Tasmanian Devil</dt> 
-</dl>
+<!-- HTML5 examples --> 
+
+<details> 
+<dt>Important Notes</dt> 
+<dd>This tag seems to be reused too much under HTML5!<dd> 
+</details>
+
+<figure> 
+<dt>Moose Baby!</dt> 
+<dd> 
+<img src="desmond.jpg" alt="Desmond Baby" height="320" width="150"> 
+<p>A photo of Desmond circa 2010.</p> 
+</dd> 
+</figure>
