@@ -1,8 +1,2 @@
-<code
-    class="class name(s)"
-    dir="ltr | rtl"
-    id="unique alphanumeric identifier"
-    lang="language code"
-    style="style information"
-    title="advisory text">
-</code>
+<p>To increment a variable <var>count</var>, use 
+<code> count++ </code> or <code> count = count + 1 </code>.</p>
