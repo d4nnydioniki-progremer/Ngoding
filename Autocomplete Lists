@@ -1,0 +1,7 @@
+<p><label>Favorite Dog: <input type="text" list="dogs"></label></p> 
+<datalist id="dogs"> 
+    <option>Angus</option> 
+    <option>Tucker</option> 
+    <option>Cisco</option> 
+    <option>Sabrina</option> 
+</datalist>
