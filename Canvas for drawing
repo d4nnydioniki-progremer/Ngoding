@@ -1,23 +1,12 @@
-<canvas
-      accesskey="spaced list of accelerator key(s)"
-      class="class name(s)"
-      contenteditable="true | false | inherit"
-      contextmenu="id of menu"
-      data-x="user-defined data"
-      dir="ltr | rtl"
-      draggable="true | false | auto"
-      height="pixels"
-      hidden="hidden"
-      id="unique alphanumeric identifier"
-      itemid="microdata id in URL format"
-      itemprop="microdata value"
-      itemref="space-separated list of IDs that may contain microdata"
-      itemscope="itemscope"
-      itemtype="microdata type in URL format"
-      lang="language code"
-      spellcheck="true | false"
-      style="style information"
-      tabindex="number"
-      title="advisory text"
-      widht="pixels">
-</canvas>
+<canvas id="canvas1" height="400" width="400"> 
+<p class="error">Canvas-Supporting Browser Required</p> 
+</canvas> 
+<script type="text/javascript"> 
+ var canvas = document.getElementById("canvas1"); 
+ var context = canvas.getContext("2d"); 
+ /* draw simple figure of red and green squares */ 
+ context.fillStyle = "rgb(255,0,0)"; 
+ context.fillRect(0,0,100,100); 
+ context.fillStyle = "rgb(0,255,0)"; 
+ context.fillRect(25,25,50,50); 
+</script>
