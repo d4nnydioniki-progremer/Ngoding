@@ -1,7 +1,9 @@
-<br
-    class="class name(s)"
-    clear="all | left | none | right"
-    id="unique alphanumeric identifier"
-    style="style information"
-    title="advisory text">
-</br>
+<p>This text will be broken here <br>and continued on a new line.</p>
+
+<p>XHTML<br />syntax!</p>
+
+<address> 
+PINT Inc.<br> 
+2105 Garnet Ave<br> 
+San Diego, CA 92109<br> 
+</address>
