@@ -1,9 +1,14 @@
-<div
-      align="center | justify | left | right"
-      class="class name(s)"
-      dir="ltr | rtl"
-      id="unique alphanumeric identifier"
-      lang="language code"
-      style="style information"
-      title="advisory text">
+<div align="justify"> 
+<!-- IE syntax --> 
+   All text within this division will be justified  
+</div>
+
+<div class="special" id="div1" style="background-color: yellow;"> 
+ Divs are useful for setting arbitrary style 
+</div>
+
+<div class="container"> 
+  <div class="wrapper"> 
+    <div class="content"><p>I have divitis</p></div> 
+  </div> 
 </div>
