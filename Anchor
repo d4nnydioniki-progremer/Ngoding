@@ -1,0 +1,26 @@
+<!-- anchor linking to external file --> 
+<a href="http://www.democompany.com/">External Link</a>
+
+<!-- anchor linking to file on local file system --> 
+<a href="file:/c:\html\index.html">local file link</a>
+
+<!-- anchor invoking anonymous FTP --> 
+<a href="ftp://ftp.democompany.com/freestuff">Anonymous FTP 
+link</a>
+
+<!-- anchor invoking FTP with password --> 
+<a href="ftp://joeuser:secretpassword@democompany.com/path/file"> 
+FTP with password</a>
+
+<!-- anchor invoking mail --> 
+<a href="mailto:fakeid@democompany.com">Send mail</a>
+
+<!-- anchor used to define target destination within document --> 
+<a name="jump">Jump target</a>
+
+<!-- anchor linking internally to previous target anchor --> 
+<a href="#jump">Local jump within document</a>
+
+<!-- anchor linking externally to previous target anchor --> 
+<a href="http://www.democompany.com/document#jump"> 
+Remote jump to a position within a document</a>
