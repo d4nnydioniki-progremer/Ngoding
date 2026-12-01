@@ -1,11 +1,3 @@
-<font
-    class="class name(s)"
-    color="color name | #RRGGBB"
-    dir="ltr | rtl"
-    face="font name"
-    id="unique alphanumeric identifier"
-    lang="language code"
-    size="1 to 7 | +1 to +6 | -1 to -6"
-    style="style information"
-    title="advisory text">
-</font>
+<p><font color="#FF0000" face="Helvetica, Times Roman" size="+1"> 
+ Relatively large red text in Helvetica or Times. 
+</font></p>
