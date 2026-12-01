@@ -1,21 +1,23 @@
-<footer
-      accesskey="spaced list of accelerator key(s)"
-      class="class name(s)"
-      contenteditable="true | fslse | inherit"
-      contextmenu="id of menu"
-      data-x="user-defined data"
-      dir="ltr | rtl"
-      draggable="true | false | auto"
-      hidden="hidden"
-      id="unique alphanumeric identifier"
-      itemid="microdata id in URL format"
-      itemprop="microdata value"
-      itemref="space-separated list of IDs that may contain microdata"
-      itemscope="itemscope"
-      itemtype="microdata type in URL format"
-      lang="language code"
-      spellcheck="true | false"
-      style="style information"
-      tabindex="number"
-      title="advisory text">
-</footer>
+<!DOCTYPE html> 
+<html> 
+<head> 
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"> 
+<title>Document Footer</title> 
+</head> 
+<body> 
+ <header><h1>Welcome to the Example</h1></header> 
+ <p>Yes it is another boring example.</p> 
+ <footer><p>&copy; 2010 Boring Examples, Inc.</p></footer> 
+</body> 
+</html>
+<!-- Simple section footer --> 
+<section> 
+ <header> 
+<h1>Section Heading</h1> 
+ </header> 
+ <p>Section Body</p> 
+ <p>More Body</p> 
+<footer> 
+ <p>Boring Example &copy; 2010</p> 
+</footer> 
+</section>
