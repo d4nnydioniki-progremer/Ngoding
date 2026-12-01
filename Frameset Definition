@@ -1,0 +1,27 @@
+<!-- This example defines a frame set of three columns. The middle column 
+is 50 pixels wide. The first and last columns fill the remaining space.  --> 
+
+<frameset cols="*,50,*"> 
+<frame src="column1.html"> 
+<frame src="column2.html"> 
+  <frame src="column3.html"> 
+</frameset>
+
+<!-- This example defines a frame set of two columns, one of which is 20% 
+of the screen, and the other, 80%. --> 
+
+<frameset cols="20%, 80%"> 
+  <frame src="controls.html" name="controls"> 
+  <frame src="display.html" name="body"> 
+  <noframes> 
+    <p>Error: No frame support</p> 
+  </noframes> 
+</frameset>
+
+<!-- This example defines two rows, one of which is 10% of the screen,  
+and the other, whatever space is left. --> 
+
+<frameset rows="10%, *"> 
+  <frame src="adbanner.html" name="ad_frame"> 
+  <frame src="contents.html" name="content_frame"> 
+</frameset>
