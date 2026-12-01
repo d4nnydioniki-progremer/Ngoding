@@ -1,8 +1,21 @@
-<dd
-    class="class name(s)"
-    dir="ltr | rtl"
-    id="unique alphanumeric identifier"
-    lang="language code"
-    style="style information"
-    title="advisory text">
-</dd>
+<dl> 
+<dt>DOG</dt> 
+<dd>A domesticated animal that craves attention all the time</dd> 
+     <dt>CAT</dt> 
+<dd>An animal that would just as soon ignore you until it 
+            gets hungry</dd> 
+</dl>
+<!-- HTML5 Example --> 
+
+<details> 
+<dt>Important Note</dt> 
+<dd>This tag seems to be reused too much under HTML5!<dd> 
+</details>
+
+<figure> 
+<dt>Moose Baby!</dt> 
+<dd> 
+<img src="desmond.jpg" alt="Desmond Baby" height="320" width="150"> 
+<p>A photo of Desmond circa 2010.</p> 
+</dd> 
+</figure>
