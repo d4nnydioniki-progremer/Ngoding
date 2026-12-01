@@ -1,14 +1,9 @@
-<button
-      accesskey="key"
-      class="class name(s)"
-      dir="ltr | rtl"
-      disabled="disabled"
-      id="unique alphanumeric identifier"
-      lang="language code"
-      name="button name"
-      style="style information"
-      tabindex="number"
-      title="advisory text"
-      type="button | reset | submit"
-      value="button value">
-</button>
+<button name="Submit" 
+        value="Submit" 
+        type="Submit">Submit Request</button>
+
+<button type="button" 
+        onclick="doSomething();">Click This Button</button>
+
+<button type="button"> 
+<img src="polkadot.gif" alt="Polkadot"></button>
