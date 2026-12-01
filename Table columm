@@ -1,14 +1,12 @@
-<col
-    align="center | char | justify | left | right"
-    char="character"
-    charoff="number"
-    class="class name(s)"
-    dir="ltr | rtl"
-    id="unique alphanumeric identifier"
-    lang="language code"
-    span="number"
-    style="style information"
-    title="advisory text"
-    valign="baseline | bottom | middle | top"
-    width="column width specification">
-</col>
+<table border="1" width="400"> 
+<colgroup> 
+ <col align="center" width="150" /> 
+ <col align="right" /> 
+</colgroup> 
+  <td>This column is aligned to the center.</td> 
+  <td>This one is aligned to the right.</td> 
+</td> 
+<tr><td>!</td><td>?</td></tr> 
+
+<tr><td>!</td><td>?</td></tr> 
+</table>
