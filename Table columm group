@@ -1,14 +1,8 @@
-<colgroup
-      align="center | char | justify | left | right"
-      char="character"
-      charoff="number"
-      class="class name(s)"
-      dir="ltr | rtl"
-      id="unique alphanumeric identifier"
-      lang="language code"
-      span="number"
-      style="style information"
-      title="advisory text"
-      valign="baseline | bottom | middle | top"
-      width="column width specification">
+<colgroup span="2" align="char" char=":" valign="center"> 
+ <col /><col /><col /> 
+</colgroup>
+
+<colgroup style="background-color: green;"> 
+ <col align="left" /> 
+ <col align="center" /> 
 </colgroup>
