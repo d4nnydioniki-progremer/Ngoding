@@ -1,6 +1,5 @@
-<basefont
-      color="color name | #RRGGBB"
-      face="font name(s)"
-      id="unique alphanumeric identifier"
-      size="1-7 | +/-int">
-</basefont>
+<!-- Standard HTML syntax --> 
+<basefont color="#ff0000" face="Helvetica" size="+2">
+
+<!-- XHTML style syntax -->
+<basefont color="#ff0000" face="Helvetica" size="+2" />
