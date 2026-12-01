@@ -1,8 +1,2 @@
-<big
-    class="class name(s)"
-    dir="ltr | rtl"
-    id="unique alphanumeric identifier"
-    lang="language code"
-    style="style information"
-    title="advisory text">
-</big>
+<p>This text is regular size. <big>This text is larger.</big> Now back to 
+regular size.</p>
