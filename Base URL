@@ -1,5 +1,8 @@
-<base
-    href="URL"
-    target="frame or window name | _blank | _parent | _self | _top"
-            (transitional only)>
-</base>
+<!-- standard HTML syntax ---> 
+<base href="http://www.htmlref.com/">
+
+<-- XHTML syntax --> 
+<base href="http://www.htmlref.com/" />
+
+<!-- with frames --> 
+<base target="_blank" href="http://www.htmlref.com/">
