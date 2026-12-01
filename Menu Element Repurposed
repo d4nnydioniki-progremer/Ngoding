@@ -1,6 +1,10 @@
-<menu type="list" id="oldStyle"> 
-   <li>Item 1</li> 
-   <li>Item 2</li> 
-   <li>Item 3</li> 
-   <li>Item 4</li> 
+<menu type="toolbar" id="fileMenu" label="File"> 
+  <li><a href="javascript:newItem();">New</a></li> 
+  <li><a href="javascript:openItem();">Open</a></li> 
+  <li><a href="javascript:closeItem();">Close</a></li> 
+  <hr> 
+  <li><a href="javascript:saveItem();">Save</a></li> 
+  <li><a href="javascript:saveAsItem();">Save as...</a></li> 
+  <hr> 
+  <li><a href="javascript:exitApp();">Exit</a></li> 
 </menu>
